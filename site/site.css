@@ -41,6 +41,7 @@ svg { flex: none; }
 .btn.dl:hover { background: #6cccff; }
 .btn.gh { border: 1px solid var(--line); background: var(--bg2); }
 .btn.gh:hover { border-color: var(--sky); }
+.btn .star { fill: #ffb800; }
 .screen { margin: 0; background: #000; border: 2px solid var(--line); border-radius: 10px; padding: 12px; }
 .screen img { display: block; width: 100%; height: auto; image-rendering: pixelated; aspect-ratio: 320 / 224; }
 
@@ -80,6 +81,10 @@ summary::after { content: "+"; font-family: var(--digits); color: var(--sky); fo
 details[open] summary::after { content: "−"; }
 details p { margin: 10px 0 0; color: var(--muted); max-width: 70ch; }
 .faq { margin-top: 32px; }
+
+/* star call, closing the home page */
+.star-cta { text-align: center; }
+.star-cta p { color: #c4cbd9; margin: 14px 0 26px; }
 
 /* guide pages: one column of prose, at reading width */
 .article { max-width: 72ch; padding-top: 40px; }
